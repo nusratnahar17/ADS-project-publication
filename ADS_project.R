@@ -77,7 +77,7 @@ se.matrix <- cbind(se.rpm.micro, se.rpm.arg)
 par(mar = c(5, 4, 4, 10), xpd = TRUE)
 
 matplot(Ramanshift, mean.matrix[, c(1, 2)], type = "l",  
-        xlab = "Raman Shift (cm????)", ylab = "Normalized Intensity (a.u.)",  # <- removed y-axis label
+        xlab = "Raman Shift (cm⁻¹)", ylab = "Normalized Intensity (a.u.)",  # <- removed y-axis label
         xlim = c(300, 1800), lwd = 2, col = c("#d95f02", "#1b9e77" ), lty = 1, 
         ylim = c(min(mean.matrix[, c(1, 2)] - se.matrix[, c(1, 2)]), 
                  max(mean.matrix[, c(1, 2)] + se.matrix[, c(1, 2)])),
@@ -382,7 +382,7 @@ par(mar = c(6, 2, 4, 2))  # reduce left margin since no y-axis text
 plot(Ramanshift, mean.glu.offset, type = "l", lwd = 2.5, col = "#FF1493",
      xlim = c(300, 1800),
      ylim = c(min(mean.micro - se.micro), max(mean.glu.offset + se.glu)),
-     xlab = "Raman shift (cm???�)",
+     xlab = "Raman shift (cm???¹)",
      ylab = "",          # remove y-axis label
      yaxt = "n",         # remove y-axis ticks and labels
      xaxt = "n",
@@ -442,7 +442,7 @@ par(mar = c(6, 2, 4, 2))  # reduce left margin
 plot(Ramanshift, mean.glu.ana.offset, type = "l", lwd = 2.5, col = "#4B0082",
      xlim = c(300, 1800),
      ylim = c(ymin, ymax),
-     xlab = "Raman shift (cm???�)",
+     xlab = "Raman shift (cm???¹)",
      ylab = "",  
      yaxt = "n",  # remove y-axis
      xaxt = "n",
@@ -552,3 +552,4 @@ pairwise.lda <- pairwise.adonis(
   p.adjust.m = "BH"
 )
 print(pairwise.lda)
+
